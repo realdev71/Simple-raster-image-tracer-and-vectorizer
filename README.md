@@ -3,10 +3,10 @@
 
 Simple raster image tracer and vectorizer written in C# for desktop.
 
-This is a port of imagetracerjava: https://github.com/jankovicsandras/imagetracerjava
+This is a port of imagetracerjava: https://github.com/realdev71/imagetracerjava
 
 ### Process overview
-See [Process overview and Ideas for improvement](https://github.com/jankovicsandras/imagetracerjava/blob/master/process_overview.md)
+See [Process overview and Ideas for improvement](https://github.com/realdev71/imagetracerjava/blob/master/process_overview.md)
 
 ### License
 #### The Unlicense / PUBLIC DOMAIN
